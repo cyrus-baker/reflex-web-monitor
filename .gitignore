@@ -1,0 +1,17 @@
+assets/external/
+*.py[cod]
+.states
+.web
+*.db
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+assets/
+
+# Virtual environments
+.venv
